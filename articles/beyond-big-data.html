@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Beyond Big Data: Why Data Quality Matters in the Age of AI | Sara Hosseini</title>
+
+  <meta name="description" content="A research-based perspective on data quality, machine learning, experimental design and reliable business forecasting by Sara Hosseini Ghalehjough.">
+
+  <meta name="author" content="Sara Hosseini Ghalehjough">
+
+  <link rel="canonical" href="https://sara-hosseini.github.io/articles/beyond-big-data.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Beyond Big Data: Why Data Quality Matters in the Age of AI">
+  <meta property="og:description" content="Does having more data always lead to better model performance? A research-based perspective on data quality and business analytics.">
+  <meta property="og:url" content="https://sara-hosseini.github.io/articles/beyond-big-data.html">
+  <meta property="article:published_time" content="2026-12-11">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #0f172a;
+      color: #cbd5e1;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 17px;
+      line-height: 1.85;
+    }
+
+    header {
+      border-bottom: 1px solid #334155;
+      background: #0b1120;
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: bold;
+      color: #f1f5f9;
+      text-decoration: none;
+    }
+
+    a {
+      color: #67e8f9;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 850px;
+      margin: auto;
+      padding: 55px 25px 70px;
+    }
+
+    .category {
+      color: #67e8f9;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 46px);
+      line-height: 1.25;
+      color: #f8fafc;
+      margin: 15px 0 20px;
+    }
+
+    .metadata {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 35px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #334155;
+    }
+
+    h2 {
+      color: #67e8f9;
+      font-size: 25px;
+      line-height: 1.4;
+      margin-top: 45px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      margin: 0 0 20px;
+    }
+
+    ul {
+      padding-left: 25px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: #f1f5f9;
+    }
+
+    .reference {
+      background: #162033;
+      border-left: 3px solid #22d3ee;
+      border-radius: 6px;
+      padding: 24px;
+      margin-top: 20px;
+      font-size: 15px;
+    }
+
+    .note {
+      font-size: 14px;
+      color: #94a3b8;
+      margin-top: 20px;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 35px;
+      border: 1px solid #334155;
+      border-radius: 7px;
+      padding: 10px 20px;
+    }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid #334155;
+      padding: 25px;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 30px 20px 45px;
+      }
+
+      body {
+        font-size: 16px;
+      }
+
+      h2 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a class="brand" href="../index.html">Sara Hosseini</a>
+    <a href="../index.html">Home &amp; Portfolio</a>
+  </nav>
+</header>
+
+<main>
+  <article>
+
+    <div class="category">Articles &amp; Insights / Data Analytics</div>
+
+    <h1>Beyond Big Data: Why Data Quality Matters in the Age of AI</h1>
+
+    <div class="metadata">
+      By Sara Hosseini Ghalehjough &middot;
+      <time datetime="2026-12-11">December 11, 2026</time>
+    </div>
+
+    <p>We often say that having more data allows us to train a model better. With a larger dataset, we have more flexibility in dividing our data into training and testing sets. The model can also learn from a wider range of observations.</p>
+
+    <p>But does having more data always lead to better results?</p>
+
+    <p>I don't think we can make that assumption without first understanding the quality of the data we have.</p>
+
+    <p>Some data errors may have very little influence on model performance, while others can mislead the model and cause it to learn incorrect patterns. So, before deciding whether we need more data or a more complex model, I would first investigate the data itself.</p>
+
+    <h2>What I found interesting in recent research</h2>
+
+    <p>I recently read a study by Mohammed et al. (2025), published in <em>Information Systems</em>, which investigates the relationship between data quality and machine learning performance.</p>
+
+    <p>The researchers examined 19 machine learning algorithms and six dimensions of data quality:</p>
+
+    <ul>
+      <li>Consistent representation</li>
+      <li>Completeness</li>
+      <li>Feature accuracy</li>
+      <li>Target accuracy</li>
+      <li>Uniqueness</li>
+      <li>Target class balance</li>
+    </ul>
+
+    <p>What I found particularly interesting was that these dimensions did not affect model performance equally.</p>
+
+    <p>In their experiments, missing values and inaccurate features had a considerable impact across different machine learning tasks. Incorrect target values were also particularly important in classification and regression.</p>
+
+    <p>Other issues, such as duplicate records and inconsistent representations, generally had a smaller impact under the conditions examined.</p>
+
+    <p>This raises an interesting question for businesses: should we spend the same amount of time and resources fixing every type of data quality issue?</p>
+
+    <p>I think the answer depends on the nature of the problem we are trying to solve.</p>
+
+    <h2>Is an outlier always a problem?</h2>
+
+    <p>Let's consider a simple example. A retailer normally has daily sales of around €2,500, but on one particular day, sales reach €12,500.</p>
+
+    <p>From a statistical perspective, this observation might be considered an outlier. But before removing it, I would want to know why it happened.</p>
+
+    <p>Was there an error in the system? Were some transactions recorded twice? Or did the company run a successful promotional campaign that day?</p>
+
+    <p>If the increase in sales was real, this observation could actually be valuable for training a forecasting model. If similar conditions occur again, we would want the model to be able to account for them, provided that the relevant explanatory information is available.</p>
+
+    <p>I would approach missing values in a similar way. Before deciding how to handle them, I would investigate why those values are missing in the first place.</p>
+
+    <p>Sometimes, the reason behind a missing value can be just as important as the value itself.</p>
+
+    <h2>Would I choose more data or better data?</h2>
+
+    <p>Suppose we have two datasets available for training a predictive model.</p>
+
+    <p>The first contains one million records, with an error rate of 20%. The second contains 100,000 records, with an error rate of only 1%.</p>
+
+    <p>At first, the second dataset might seem like the better option. But assuming these percentages refer to records containing errors, the first dataset still contains 800,000 potentially error-free records, compared with 99,000 in the second.</p>
+
+    <p>I wouldn't make a decision based only on these percentages.</p>
+
+    <p>I would examine both datasets to understand what kinds of errors they contain, how serious those errors are, whether they can be corrected, and how well each dataset represents the different situations that the business may face.</p>
+
+    <p>Having more data is useful, but only if the information it provides helps the model learn relevant patterns.</p>
+
+    <h2>How would I compare the two datasets?</h2>
+
+    <p>I would start by investigating the quality issues in both datasets. After that, I would train the same type of model on each dataset and evaluate both models using a common, independent test set.</p>
+
+    <p>The way I divide the data would also depend on the nature of the business problem.</p>
+
+    <p>For example, in sales forecasting, I would not necessarily use a random 80/20 split. Business conditions change over time, and events that influence sales in one year may not have occurred in previous years.</p>
+
+    <p>One approach would be to train the model on the first two years of data and test it on the following year. I would then include that year in the training dataset and test the model on the next year. This approach is known as <strong>expanding-window walk-forward validation.</strong></p>
+
+    <p>I used this approach in my master's thesis on stock price forecasting and found it particularly useful for evaluating model performance under changing market conditions. <a href="../project-thesis.html">Read more about my thesis.</a></p>
+
+    <p>I think the same reasoning can be applied to many business forecasting problems. Customer behaviour, market demand, and economic conditions do not remain constant either.</p>
+
+    <p>By repeating the training and testing process over different periods, I could evaluate how well the models perform under changing business conditions.</p>
+
+    <p>Depending on the forecasting objective, I could compare the models using metrics such as MAE or RMSE.</p>
+
+    <p>I would also conduct experiments using comparable datasets of equal size to better understand whether differences in performance come from data quality or simply from having more observations.</p>
+
+    <h2>What happens after deployment?</h2>
+
+    <p>Another important point is that having high-quality training data does not guarantee reliable predictions in the future.</p>
+
+    <p>A model may perform well during development but produce unreliable results when the new data it receives contains errors or differs significantly from the data it was trained on.</p>
+
+    <p>This is why I believe data quality should be monitored throughout the entire machine learning lifecycle, rather than being treated as a one-time preprocessing task.</p>
+
+    <h2>My perspective</h2>
+
+    <p>I don't see data quality and data quantity as competing concepts. Both are important, but their importance depends on the problem, the characteristics of the data, and the algorithm we use.</p>
+
+    <p>The same applies to data-centric and model-centric AI. Improving the model is important, but before increasing its complexity, we should understand whether the problem actually comes from the model or from the data.</p>
+
+    <p>For me, the most important question is not simply how much data we have, but what the model can reliably learn from it.</p>
+
+    <h2>Research reference</h2>
+
+    <div class="reference">
+      Mohammed, S., Budach, L., Feuerpfeil, M., Ihde, N., Nathansen, A., Noack, N., Patzlaff, H., Naumann, F., &amp; Harmouch, H. (2025). The effects of data quality on machine learning performance on tabular data. <em>Information Systems, 132</em>, 102549.
+      <br><br>
+      <a href="https://doi.org/10.1016/j.is.2025.102549" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.is.2025.102549</a>
+    </div>
+
+    <p class="note">The referenced study examines data quality through controlled, artificially introduced errors. Its findings should therefore be interpreted within the scope of its experiments. The business examples and proposed evaluation approaches in this article are illustrative and reflect my own interpretation.</p>
+
+    <a class="back" href="../index.html">&larr; Back to portfolio</a>
+
+  </article>
+</main>
+
+<footer>
+  &copy; 2026 Sara Hosseini Ghalehjough
+</footer>
+
+</body>
+</html>
